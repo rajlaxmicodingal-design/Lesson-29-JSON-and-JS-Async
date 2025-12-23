@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>JS Async</h1>
+    <p id="demo"></p>
+    <script>
+        async function add(a, b) {
+            let response = await a + b;
+            display(response);
+        }
+        function display(value) {
+            document.getElementById("demo").innerHTML = "The sum is: " + value;
+        }
+        add(5, 10);  
+    </script>
+</body>
+
+</html>

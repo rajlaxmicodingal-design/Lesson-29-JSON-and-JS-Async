@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>JS Promise</h1>
+        <p id="demo"></p>
+        <script>
+            let promise = new Promise(function(resolve, reject) {
+                let success = true; // Change to false to test rejection
+                if (success) {
+                    resolve("Promise resolved successfully!");
+                } else {
+                    reject("Promise rejected.");
+                }
+            });
+
+            promise.then(
+                function(value) {
+                    document.getElementById("demo").innerHTML = value;
+                },
+                function(error) {
+                    document.getElementById("demo").innerHTML = error;
+                }
+            );
+        </script>
+    </body>
+</html>

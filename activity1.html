@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Convert JS object into JSON string and send it to the server</h2>
+    <p id="result"></p>
+    <script>
+        var obj = { name: "John", age: 30, city: "New York" };
+        var jsonString = JSON.stringify(obj);
+        var newObj = JSON.parse(jsonString);
+        document.getElementById("result").innerHTML = "JSON String: " + newObj.name + ", " + newObj.age + ", " + newObj.city;
+    </script>
+</body>
+
+</html>
